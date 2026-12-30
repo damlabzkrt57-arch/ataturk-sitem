@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atatürk | Bir Cumhuriyet Hikâyesi</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f2ec;color:#252525;line-height:1.8}
+header{background:#101b2b;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold;color:#e7c77b}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e7c77b}
+.hero{min-height:510px;background:linear-gradient(90deg,rgba(5,13,25,.93),rgba(5,13,25,.55)),url('https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk.jpg') center 25%/cover;color:white;display:flex;align-items:center;padding:70px 10%}
+.hero-content{max-width:720px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin-bottom:20px}
+.hero p{font-size:19px;color:#eee}
+.hero small{display:block;margin-top:20px;color:#e7c77b;letter-spacing:4px}
+.button{display:inline-block;background:#a9232d;color:white;padding:12px 24px;text-decoration:none;border-radius:5px;margin-top:25px}
+section{padding:75px 9%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;color:#17283e}
+.section-title p{color:#777}
+.intro{max-width:1000px;margin:auto}
+.intro p{margin-bottom:18px;text-align:justify}
+.quote{background:#17283e;color:white;text-align:center;padding:55px 12%;font-size:23px;font-style:italic}
+.quote span{display:block;color:#e7c77b;font-size:14px;margin-top:15px}
+.timeline{max-width:900px;margin:auto;border-left:3px solid #a9232d;padding-left:30px}
+.event{margin-bottom:30px;position:relative}
+.event:before{content:"";width:15px;height:15px;background:#a9232d;border-radius:50%;position:absolute;left:-39px;top:9px}
+.event h3{color:#a9232d;font-size:22px}
+.event p{color:#444}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:25px;border-radius:9px;box-shadow:0 5px 20px #00000012;border-top:4px solid #a9232d}
+.card h3{color:#17283e;margin-bottom:10px}
+.gallery{background:#fff}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.photo{background:#f5f2ec;border-radius:9px;overflow:hidden;box-shadow:0 5px 18px #00000014}
+.photo img{width:100%;height:310px;object-fit:contain;background:#e9e6df;display:block}
+.photo p{padding:15px;text-align:center;font-weight:bold}
+.quiz{max-width:850px;margin:auto;background:white;padding:30px;border-radius:12px;box-shadow:0 5px 20px #00000012}
+.question{padding:20px 0;border-bottom:1px solid #ddd}
+.question h3{margin-bottom:12px;color:#17283e}
+.answer{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px;background:#fafafa;cursor:pointer;font-size:15px}
+.answer:hover{background:#eee}
+.answer.correct{background:#d8f1dc;border-color:#299b45}
+.answer.wrong{background:#f8d7da;border-color:#c52b39}
+#result{font-size:20px;font-weight:bold;text-align:center;margin:25px 0}
+#score{text-align:center;font-size:18px}
+.quiz-button{display:block;margin:20px auto;background:#a9232d;color:white;border:0;padding:13px 30px;border-radius:6px;font-size:16px;cursor:pointer}
+footer{background:#101b2b;color:white;text-align:center;padding:35px 15px}
+footer strong{color:#e7c77b;letter-spacing:2px}
+footer p{margin-top:10px;color:#ccc}
+@media(max-width:600px){
+header{justify-content:center}
+nav{justify-content:center}
+.hero{padding:55px 7%}
+section{padding:55px 7%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ATATÜRK</div>
+<nav>
+<a href="#hayati">Hayatı</a>
+<a href="#zaman">Zaman Çizelgesi</a>
+<a href="#inkilaplar">İnkılaplar</a>
+<a href="#galeri">Fotoğraflar</a>
+<a href="#quiz">Bilgi Yarışması</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Mustafa Kemal Atatürk</h1>
+<p>Bir milletin kaderini değiştiren liderin hayatı, mücadelesi ve fikirleri...</p>
+<small>1881 – 1938</small>
+<a class="button" href="#hayati">Hayatını Keşfet</a>
+</div>
+</div>
+
+<section id="hayati">
+<div class="section-title">
+<h2>Atatürk'ün Hayatı</h2>
+<p>Bir liderin çocukluğundan Cumhuriyet'in kuruluşuna uzanan yolculuğu</p>
+</div>
+
+<div class="intro">
+<h2>Çocukluk Yılları</h2>
+<p>Mustafa Kemal Atatürk, 1881 yılında Selanik'te dünyaya geldi. Babası Ali Rıza Efendi, annesi Zübeyde Hanım'dır. Kız kardeşi Makbule Hanım'dır. Çocukluk yıllarını Selanik'te geçiren Mustafa, küçük yaşlardan itibaren öğrenmeye ve araştırmaya meraklıydı.</p>
+
+<p>İlk eğitimine annesinin isteğiyle Mahalle Mektebi'nde başladı. Daha sonra Şemsi Efendi Okulu'na geçti. Bu okul, onun eğitim hayatında önemli bir yere sahip oldu. Babasını küçük yaşta kaybetmesi üzerine bir süre ailesiyle birlikte dayısının çiftliğinde yaşadı. Daha sonra eğitimine devam etmek için Selanik'e döndü.</p>
+
+<h2>Eğitim Hayatı</h2>
+<p>Mustafa Kemal, askerlik mesleğine ilgi duyuyordu. Selanik Askerî Rüştiyesi'ne girdi. Matematik öğretmeni ona başarısından dolayı "Kemal" adını verdi. Böylece adı Mustafa Kemal oldu.</p>
+
+<p>Ardından Manastır Askerî İdadisi'nde eğitim gördü. Burada tarih, edebiyat ve ülke meseleleriyle yakından ilgilendi. Daha sonra İstanbul'daki Harp Okulu'na girdi. 1902 yılında teğmen olarak mezun oldu. Harp Akademisi'ni tamamlayarak 1905 yılında kurmay yüzbaşı rütbesiyle askerlik hayatına başladı.</p>
+
+<h2>Askerlik Yılları</h2>
+<p>Mustafa Kemal, görev yaptığı yıllarda ülkenin içinde bulunduğu sorunları yakından gözlemledi. Şam'da, Trablusgarp'ta, Balkan Savaşları'nda ve farklı görevlerde bulundu. Trablusgarp Savaşı sırasında yerel halkla birlikte İtalyan kuvvetlerine karşı mücadele etti.</p>
+
+<p>1915 yılında Çanakkale Cephesi'nde gösterdiği başarılarla tanındı. Özellikle Anafartalar'daki komutanlığı, onun askerî yeteneğini ortaya koydu. Çanakkale'de kazanılan başarılar, Türk milletinin bağımsızlık inancını güçlendirdi.</p>
+
+<h2>Kurtuluş Savaşı'nın Başlaması</h2>
+<p>Birinci Dünya Savaşı'nın ardından Osmanlı Devleti yenildi. Ülkenin çeşitli bölgeleri işgal edilmeye başlandı. Mustafa Kemal, milletin bağımsızlığını kazanması gerektiğine inanıyordu.</p>
+
+<p>19 Mayıs 1919 tarihinde Samsun'a çıktı. Bu tarih, Millî Mücadele'nin başlangıcı olarak kabul edilir. Ardından Havza Genelgesi yayımlandı. Amasya Genelgesi ile milletin bağımsızlığını yine milletin azim ve kararının kurtaracağı vurgulandı.</p>
+
+<p>Erzurum ve Sivas kongrelerinde millî birlik ve bağımsızlık düşüncesi güçlendirildi. 23 Nisan 1920 tarihinde Türkiye Büyük Millet Meclisi Ankara'da açıldı. Mustafa Kemal, Meclis Başkanı seçildi.</p>
+
+<h2>Kurtuluş Savaşı</h2>
+<p>Türk milleti, bağımsızlığı için büyük bir mücadele verdi. Doğu, Güney ve Batı cephelerinde önemli gelişmeler yaşandı. İnönü Muharebeleri, Sakarya Meydan Muharebesi ve Büyük Taarruz, Kurtuluş Savaşı'nın önemli aşamalarıdır.</p>
+
+<p>Mustafa Kemal, Sakarya Meydan Muharebesi'ndeki başarısının ardından gazilik unvanını ve mareşal rütbesini aldı. 26 Ağustos 1922'de Büyük Taarruz başladı. 30 Ağustos 1922'de Başkomutanlık Meydan Muharebesi kazanıldı. 9 Eylül 1922'de İzmir'in kurtuluşuyla işgalin sona ermesinde önemli bir aşamaya ulaşıldı.</p>
+
+<h2>Cumhuriyet'in İlanı</h2>
+<p>Millî Mücadele'nin kazanılmasının ardından yeni devletin yönetim biçiminin belirlenmesi gerekiyordu. 29 Ekim 1923 tarihinde Cumhuriyet ilan edildi. Mustafa Kemal Atatürk, Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı seçildi.</p>
+
+<p>Cumhuriyet, egemenliğin millete ait olduğu yeni bir yönetim anlayışını temsil ediyordu. Atatürk, ülkenin çağdaşlaşması ve gelişmesi için birçok alanda yenilikler gerçekleştirdi.</p>
+
+<h2>Son Yılları ve Vefatı</h2>
+<p>Atatürk, hayatının son yıllarında da ülkenin gelişmesi için çalışmalarını sürdürdü. Türkiye'nin eğitim, ekonomi, kültür ve bilim alanlarında ilerlemesini istedi. 1934 yılında kendisine Türkiye Büyük Millet Meclisi tarafından Atatürk soyadı verildi.</p>
+
+<p>Mustafa Kemal Atatürk, 10 Kasım 1938 tarihinde İstanbul Dolmabahçe Sarayı'nda hayatını kaybetti. Naaşı önce Ankara Etnografya Müzesi'ne konuldu. Daha sonra 10 Kasım 1953 tarihinde Anıtkabir'e nakledildi.</p>
+</div>
+</section>
+
+<div class="quote">
+"Egemenlik kayıtsız şartsız milletindir."
+<span>Mustafa Kemal Atatürk</span>
+</div>
+
+<section id="zaman">
+<div class="section-title">
+<h2>Önemli Tarihler</h2>
+<p>Atatürk'ün hayatındaki önemli dönüm noktaları</p>
+</div>
+
+<div class="timeline">
+<div class="event"><h3>1881</h3><p>Mustafa Kemal, Selanik'te dünyaya geldi.</p></div>
+<div class="event"><h3>1893</h3><p>Selanik Askerî Rüştiyesi'ne başladı ve Kemal adını aldı.</p></div>
+<div class="event"><h3>1905</h3><p>Harp Akademisi'nden kurmay yüzbaşı olarak mezun oldu.</p></div>
+<div class="event"><h3>1915</h3><p>Çanakkale Cephesi'nde önemli başarılar kazandı.</p></div>
+<div class="event"><h3>19 Mayıs 1919</h3><p>Samsun'a çıkarak Millî Mücadele'yi başlattı.</p></div>
+<div class="event"><h3>23 Nisan 1920</h3><p>Türkiye Büyük Millet Meclisi açıldı.</p></div>
+<div class="event"><h3>30 Ağustos 1922</h3><p>Başkomutanlık Meydan Muharebesi kazanıldı.</p></div>
+<div class="event"><h3>29 Ekim 1923</h3><p>Türkiye Cumhuriyeti ilan edildi. Atatürk ilk cumhurbaşkanı oldu.</p></div>
+<div class="event"><h3>1934</h3><p>Mustafa Kemal'e Atatürk soyadı verildi.</p></div>
+<div class="event"><h3>10 Kasım 1938</h3><p>Atatürk, İstanbul'da hayatını kaybetti.</p></div>
+</div>
+</section>
+
+<section id="inkilaplar">
+<div class="section-title">
+<h2>Atatürk İnkılapları</h2>
+<p>Türkiye'nin çağdaşlaşması için gerçekleştirilen yenilikler</p>
+</div>
+
+<div class="cards">
+<div class="card"><h3>Siyasi Alanda</h3><p>29 Ekim 1923'te Cumhuriyet ilan edildi. 1922'de saltanat kaldırıldı. Cumhuriyet yönetimiyle millî egemenlik güçlendirildi.</p></div>
+<div class="card"><h3>Eğitim Alanında</h3><p>3 Mart 1924'te Tevhid-i Tedrisat Kanunu kabul edildi. Eğitim kurumları birleştirildi. 1928'de Harf İnkılabı gerçekleştirildi.</p></div>
+<div class="card"><h3>Hukuk Alanında</h3><p>Türk Medeni Kanunu 1926 yılında kabul edildi. Hukuk sisteminde önemli değişiklikler yapıldı.</p></div>
+<div class="card"><h3>Toplumsal Alanda</h3><p>Şapka Kanunu kabul edildi. Soyadı Kanunu çıkarıldı. Kadınların toplumsal ve siyasi hayata katılımı desteklendi.</p></div>
+<div class="card"><h3>Ekonomi Alanında</h3><p>İzmir İktisat Kongresi toplandı. Sanayi, tarım ve ulaşım alanlarında gelişme hedeflendi.</p></div>
+<div class="card"><h3>Kültür ve Bilim</h3><p>Türk Dil Kurumu ve Türk Tarih Kurumu kuruldu. Bilim, tarih ve dil çalışmalarına önem verildi.</p></div>
+</div>
+</section>
+
+<section class="gallery" id="galeri">
+<div class="section-title">
+<h2>Atatürk Fotoğraf Galerisi</h2>
+<p>Farklı dönemlerden tarihî fotoğraflar</p>
+</div>
+
+<div class="gallery-grid">
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk.jpg" alt="Atatürk portresi">
+<p>Atatürk'ün 1920'lerin başlarından portresi.</p>
+</div>
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_Pasha.jpg" alt="Mustafa Kemal Paşa">
+<p>Mustafa Kemal Paşa'nın 1920'li yıllardan portresi.</p>
+</div>
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_Atat%C3%BCrk_1921.jpg" alt="Atatürk 1921">
+<p>Atatürk, 5 Ağustos 1921'de Başkomutan olarak.</p>
+</div>
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ataturk_in_1923.jpg" alt="Atatürk 1923">
+<p>Türkiye Cumhuriyeti'nin ilan edildiği yıl, 1923.</p>
+</div>
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_%28renkli%29.jpg" alt="Atatürk renkli fotoğraf">
+<p>Atatürk'ün renklendirilmiş tarihî portresi.</p>
+</div>
+
+<div class="photo">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_Atat%C3%BCrk.png" alt="Atatürk 1923 portresi">
+<p>1923 yılında çekilmiş Atatürk portresi.</p>
+</div>
+
+</div>
+<p style="text-align:center;margin-top:25px;color:#777;font-size:13px">Fotoğraf kaynakları: Wikimedia Commons.</p>
+</section>
+
+<section id="quiz">
+<div class="section-title">
+<h2>Atatürk Bilgi Yarışması</h2>
+<p>Bakalım Atatürk hakkında ne kadar bilgi sahibisin?</p>
+</div>
+
+<div class="quiz">
+<div id="questions"></div>
+<div id="result"></div>
+<div id="score"></div>
+<button class="quiz-button" onclick="finishQuiz()">Yarışmayı Bitir</button>
+<button class="quiz-button" onclick="restartQuiz()">Yeniden Başla</button>
+</div>
+</section>
+
+<footer>
+<strong>YAPIMCI: POYRAZ BOZKURT</strong>
+<p>Mustafa Kemal Atatürk'ün aziz hatırasına saygıyla...</p>
+<p>1881 – 1938</p>
+</footer>
+
+<script>
+const quizData = [
+{
+q:"Mustafa Kemal Atatürk nerede doğmuştur?",
+a:["İstanbul","Selanik","Ankara","İzmir"],
+c:1
+},
+{
+q:"Atatürk hangi tarihte Samsun'a çıkmıştır?",
+a:["19 Mayıs 1919","23 Nisan 1920","29 Ekim 1923","30 Ağustos 1922"],
+c:0
+},
+{
+q:"Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
+a:["23 Nisan 1920","19 Mayıs 1919","29 Ekim 1923","10 Kasım 1938"],
+c:2
+},
+{
+q:"Atatürk'ün annesinin adı nedir?",
+a:["Makbule Hanım","Zübeyde Hanım","Latife Hanım","Afet Hanım"],
+c:1
+},
+{
+q:"Atatürk'e Kemal adını kim vermiştir?",
+a:["Babası","Annesi","Matematik öğretmeni","Sınıf arkadaşı"],
+c:2
+},
+{
+q:"Atatürk hangi tarihte vefat etmiştir?",
+a:["30 Ağustos 1922","29 Ekim 1923","19 Mayıs 1919","10 Kasım 1938"],
+c:3
+},
+{
+q:"Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+a:["23 Nisan 1920","29 Ekim 1923","19 Mayıs 1919","30 Ağustos 1922"],
+c:0
+},
+{
+q:"Atatürk'ün mezarının bulunduğu yer neresidir?",
+a:["Dolmabahçe Sarayı","Anıtkabir","Topkapı Sarayı","Etnografya Müzesi"],
+c:1
+}
+];
+
+let answers = {};
+let finished = false;
+
+function loadQuiz(){
+const area=document.getElementById("questions");
+area.innerHTML="";
+quizData.forEach((q,i)=>{
+let html=`<div class="question"><h3>${i+1}. ${q.q}</h3>`;
+q.a.forEach((a,j)=>{
+html+=`<button class="answer" id="q${i}a${j}" onclick="choose(${i},${j})">${String.fromCharCode(65+j)}) ${a}</button>`;
+});
+html+="</div>";
+area.innerHTML+=html;
+});
+document.getElementById("result").innerText="";
+document.getElementById("score").innerText="";
+}
+
+function choose(q,a){
+if(finished || answers[q]!==undefined)return;
+answers[q]=a;
+const correct=quizData[q].c;
+if(a===correct){
+document.getElementById(`q${q}a${a}`).classList.add("correct");
+}else{
+document.getElementById(`q${q}a${a}`).classList.add("wrong");
+document.getElementById(`q${q}a${correct}`).classList.add("correct");
+}
+}
+
+function finishQuiz(){
+if(finished)return;
+if(Object.keys(answers).length!==quizData.length){
+document.getElementById("result").innerText="Önce bütün soruları cevapla!";
+return;
+}
+finished=true;
+let score=0;
+quizData.forEach((q,i)=>{if(answers[i]===q.c)score++;});
+document.getElementById("score").innerText=`Doğru sayısı: ${score} / ${quizData.length}`;
+if(score===quizData.length){
+document.getElementById("result").innerText="HARİKASIN! Bütün soruları doğru cevapladın! 🇹🇷";
+}else if(score>=5){
+document.getElementById("result").innerText="Tebrikler! Çok güzel bir sonuç!";
+}else{
+document.getElementById("result").innerText="Püüü! Yazıklar olsun! Tuğba Hoca çok üzüldü!";
+}
+}
+
+function restartQuiz(){
+answers={};
+finished=false;
+loadQuiz();
+}
+
+loadQuiz();
+</script>
+
+</body>
+</html>
